@@ -20,3 +20,11 @@ Slicers (Country, Academic Level, Gender, Age), bookmarks, drill-through, and pa
 # Tools:
 
 Power BI Desktop, DAX, Data Modelling
+
+
+<img width="1197" height="518" alt="Overview" src="https://github.com/user-attachments/assets/03f5474a-f47c-4311-80a3-86890b67bbe8" />
+<img width="1201" height="518" alt="Mental Health   Lifestyle" src="https://github.com/user-attachments/assets/3733c531-93a3-4058-a507-74fdbfd73215" />
+<img width="1181" height="510" alt="Academic Impact" src="https://github.com/user-attachments/assets/48b42173-7361-4749-8ada-aa4f28aafa6e" />
+<img width="1188" height="515" alt="Relationships   Conflicts" src="https://github.com/user-attachments/assets/9678957c-9055-4406-822e-0da3c862936d" />
+<img width="1199" height="514" alt="Bookmarks" src="https://github.com/user-attachments/assets/56efcdc6-2f6b-45a0-8ae2-ce14d50521cc" />
+<img width="1196" height="509" alt="Student Profile" src="https://github.com/user-attachments/assets/3cf7e0d2-4068-4244-b020-a4f72044b3c7" />
