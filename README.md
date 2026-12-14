@@ -1,4 +1,4 @@
-# Students_Social_Media_Addiction-Power-BI-Dashboard
+# Students_Social_Media_Addiction-Power_BI_Dashboard
 An interactive Power BI report analyzing how social media usage affects students' academic performance, mental health, sleep, and relationships.
 
 # Report Pages:
